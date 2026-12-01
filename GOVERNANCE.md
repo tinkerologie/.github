@@ -16,10 +16,8 @@ including AI coding agents (Codex, Claude Code, Copilot, and others).
   Issues created with `gh issue create` or the API skip the template's labels,
   so automation labels them `bug` or `enhancement` from the title prefix and
   the template headings. It skips issues labeled `question`, `duplicate`,
-  `invalid`, `wontfix`, or `no-type`, leaves ambiguous issues for CodeRabbit,
-  and never re-adds a type label that a maintainer removed.
-- Use an available CodeRabbit **Coding Plan**. When unavailable, follow the
-  free-tier fallback below; a missing paid feature must not block maintenance.
+  `invalid`, `wontfix`, or `no-type`, and never re-adds a type label that a
+  maintainer removed.
 
 ## 2. Link the issue from the pull request
 
@@ -105,14 +103,10 @@ Callers pin a full commit SHA with the release tag as a comment, so a moved
 tag cannot change privileged workflow code; Dependabot proposes SHA updates
 for new releases.
 
-CodeRabbit organization settings live in
-[`tinkerologie/coderabbit`](https://github.com/tinkerologie/coderabbit).
-
 ## Free-tier planning and review
 
-Keep GitHub, Copilot, CodeRabbit and Greptile on their approved free entitlements.
+Keep GitHub, Copilot and Greptile on their approved free entitlements.
 Never enable a trial, metered continuation, recharge or paid scan to obtain a review.
-Use a CodeRabbit plan/review when the repository is eligible and quota is available.
 For an unavailable feature or exhausted quota, record that limitation and write a
 local plan covering the issue, implementation, risks and validation. Perform a
 local code review and run deterministic CI; do not claim an AI review happened.
@@ -135,6 +129,6 @@ The sole owner must keep offline account recovery material current. Administrato
 retain an emergency bypass, and the release app retains its existing exceptions.
 Use bypass only for an explicit maintainer-authorised operation and verify the
 resulting main checks. Zero required approvals avoids impossible self-approval.
-GitHub $0 stop-usage budgets, Greptile recharge off/$0 flex cap, and CodeRabbit
-Free/cancelled usage-based reviews must remain in place. Quota exhaustion may pause
+GitHub $0 stop-usage budgets and Greptile recharge off/$0 flex cap must remain
+in place. Quota exhaustion may pause
 a service; it is never permission to purchase more capacity.

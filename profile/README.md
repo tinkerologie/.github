@@ -55,7 +55,6 @@ Browse the projects below or [view all repositories](https://github.com/orgs/tin
 
 - [unraid-apps](https://github.com/tinkerologie/unraid-apps): Unraid application templates.
 - [recyclarr-config](https://github.com/tinkerologie/recyclarr-config): Recyclarr configuration based on the TRaSH Guides.
-- [coderabbit](https://github.com/tinkerologie/coderabbit): Shared review configuration.
 - [.github](https://github.com/tinkerologie/.github): Community policies and reusable automation.
 
 ## Help and contributions

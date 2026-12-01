@@ -26,12 +26,11 @@ One ruleset per repository, named **Default branch protection**:
 
 - Block deletion and force pushes of `main`.
 - Changes through pull requests only; squash merge only.
-- All review conversations must be resolved before merging (CodeRabbit included).
+- All review conversations must be resolved before merging.
 - Required status check: **CI Gate**, plus **PR Governance** where that workflow exists.
   CI Gate checks every required build/test/lint/coverage job; only explicitly
   documented event-specific skips are allowed. It must report for docs-only PRs too.
-- No automatic Copilot code review on Copilot Free. CodeRabbit reviews are
-  subject to the free plan and repository quota. Greptile OSS review is enabled for
+- No automatic Copilot code review on Copilot Free. Greptile OSS review is enabled for
   `vault`, `unraid-management-agent`, `ha-unraid`, `ha-unifi-insights` and
   `ha-philips-airpurifier`; do not enable other repositories without free OSS approval.
 - Repository admins may bypass.
